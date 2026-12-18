@@ -1,0 +1,41 @@
+{
+  "name": "time-capsule",
+  "about": "One object stays fixed while decades change around it. Fixed: 9:16, ~2.5s shots, dissolve, serif year labels, hook card at top for 3s, black end card.",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "shot_max": 2.6,
+  "transition": {
+    "type": "dissolve",
+    "duration": 0.4
+  },
+  "grade": "eq=contrast=1.04:saturation=1.06,vignette=PI/5",
+  "label": {
+    "font": "/usr/share/fonts/truetype/google-fonts/Lora-Variable.ttf",
+    "size": 92,
+    "color": "white",
+    "x": "(w-tw)/2",
+    "y": "h-330"
+  },
+  "hook": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "size": 64,
+    "color": "black",
+    "box": "white@0.92",
+    "pad": 26,
+    "y": 260,
+    "hold": 3.0
+  },
+  "end_card": {
+    "bg": "black",
+    "font": "/usr/share/fonts/truetype/google-fonts/Lora-Variable.ttf",
+    "size": 64,
+    "color": "white",
+    "duration": 3.0,
+    "default": [
+      "Some things stay.",
+      "The people who hang them change."
+    ]
+  },
+  "music": "clips/score.mp3"
+}
