@@ -21,6 +21,8 @@ python format_engine.py --format formats/time-capsule.json --batch inputs/
 [08:25:09] summary  3 variants ready in out/
 ```
 
+Full log: [run.log](run.log)
+
 ## How it works
 
 For each input the engine builds one ffmpeg filter graph:
@@ -42,7 +44,7 @@ One object stays fixed while the decades change around it. The clips come from m
 | `b-rewind` | same clips reversed, new hook and end card |
 | `c-pov` | four shots only, POV hook, one-line end card |
 
-`make_demo.py` renders the demo video from the real files and the real run log.
+**Demo video (45 s):** [format-engine-demo.mp4](format-engine-demo.mp4), the run above plus the three variants side by side.
 
 Requirements: Python 3.9+, ffmpeg. Font paths in `formats/time-capsule.json` point to standard Linux font locations; change them to any .ttf on your machine.
 
