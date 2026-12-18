@@ -1,0 +1,15 @@
+[08:24:04] format   time-capsule: fixed = aspect, pacing, transition, type, end card
+[08:24:04] batch    3 input(s) -> 3 variant(s)
+[08:24:04] input    a-forward.json  hook="Same ornament. 61 years."  order=forward
+[08:24:04] plan     8 shots -> 1080x1920 @ 24fps, dissolve 0.4s, length 20.5s
+[08:24:04] render   ffmpeg filter graph built, encoding...
+[08:24:31] done     time-capsule__a-forward.mp4  (25.1 MB, 26.1s)
+[08:24:31] input    b-rewind.json  hook="Watch it go back in time"  order=reverse
+[08:24:31] plan     7 shots -> 1080x1920 @ 24fps, dissolve 0.4s, length 18.4s
+[08:24:31] render   ffmpeg filter graph built, encoding...
+[08:24:55] done     time-capsule__b-rewind.mp4  (21.4 MB, 24.3s)
+[08:24:55] input    c-pov.json  hook="POV: you inherit the family ornament"  order=forward
+[08:24:56] plan     4 shots -> 1080x1920 @ 24fps, dissolve 0.4s, length 11.7s
+[08:24:56] render   ffmpeg filter graph built, encoding...
+[08:25:09] done     time-capsule__c-pov.mp4  (10.5 MB, 13.7s)
+[08:25:09] summary  3 variants ready in out/
