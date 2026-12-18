@@ -1,0 +1,14 @@
+{
+  "name": "a-forward",
+  "hook": "Same ornament. 61 years.",
+  "shots": [
+    {"clip": "1965.mp4", "label": "1965", "focus": 0.65},
+    {"clip": "1978.mp4", "label": "1978", "focus": 0.5},
+    {"clip": "1989.mp4", "label": "1989", "focus": 0.57},
+    {"clip": "1996.mp4", "label": "1996", "focus": 0.42},
+    {"clip": "2008.mp4", "label": "2008", "focus": 0.3},
+    {"clip": "2019.mp4", "label": "2019", "focus": 0.62},
+    {"clip": "2026.mp4", "label": "2026", "focus": 0.28},
+    {"clip": "bird.mp4", "focus": 0.57}
+  ]
+}
