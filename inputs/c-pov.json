@@ -1,0 +1,11 @@
+{
+  "name": "c-pov",
+  "hook": "POV: you inherit the family ornament",
+  "end_card": ["It was always going to be yours."],
+  "shots": [
+    {"clip": "1965.mp4", "label": "1965", "focus": 0.65},
+    {"clip": "1996.mp4", "label": "1996", "focus": 0.42},
+    {"clip": "2026.mp4", "label": "2026", "focus": 0.28},
+    {"clip": "bird.mp4", "focus": 0.57}
+  ]
+}
